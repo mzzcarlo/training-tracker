@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en"><head><style id="qw-theme">:root {
+  --color-bg: #faf9fc;
+  --color-text: #1a1a1a;
+  --color-navbar-bg: #f9f9fb;
+  --color-bg-chat-view: #fcfcfd;
+  --color-bg-secondary: #ffffff;
+  --color-bg-tertiary: #f9fafb;
+  --color-bg-hover: #f3f4f6;
+  --color-surface: #f9fafb;
+  --color-surface-hover: #f3f4f6;
+  --color-surface-active: #e5e7eb;
+  --color-border: rgba(0, 0, 0, .12);
+  --color-border-light: rgba(0, 0, 0, .06);
+  --color-border-strong: #d1d5db;
+  --color-primary: #4200db;
+  --color-primary-dark: #35009e;
+  --color-primary-light: #8575ff;
+  --color-primary-bg: #e8e6ff;
+  --color-primary-hover-border: #35009e;
+  --color-nav-icon-active: #4200db;
+  --color-nav-hover-border: #4200db;
+  --color-primary-alpha-3: color-mix(in srgb, #4200db 3%, transparent);
+  --color-primary-alpha-5: color-mix(in srgb, #4200db 5%, transparent);
+  --color-primary-alpha-8: color-mix(in srgb, #4200db 8%, transparent);
+  --color-primary-alpha-12: color-mix(in srgb, #4200db 12%, transparent);
+  --color-primary-alpha-15: color-mix(in srgb, #4200db 15%, transparent);
+  --color-primary-alpha-20: color-mix(in srgb, #4200db 20%, transparent);
+  --color-primary-alpha-25: color-mix(in srgb, #4200db 25%, transparent);
+  --color-primary-alpha-30: color-mix(in srgb, #4200db 30%, transparent);
+  --color-primary-alpha-40: color-mix(in srgb, #4200db 40%, transparent);
+  --color-primary-alpha-50: color-mix(in srgb, #4200db 50%, transparent);
+  --color-primary-alpha-60: color-mix(in srgb, #4200db 60%, transparent);
+  --color-primary-subtle: color-mix(in srgb, #4200db 12%, transparent);
+  --color-primary-border: color-mix(in srgb, #4200db 30%, transparent);
+  --color-focus-ring: color-mix(in srgb, #4200db 50%, transparent);
+  --color-sidebar-hover: color-mix(in srgb, #4200db 12%, transparent);
+  --color-accent: #4200db;
+  --color-accent-foreground: #4200db;
+  --color-accent-dark: #35009e;
+  --color-accent-light: #e8e6ff;
+  --color-accent-inverse: #ffffff;
+  --color-link: #4200db;
+  --color-primary-gradient-end: #e8e6ff;
+  --color-primary-bg-solid: #e8e6ff;
+  --color-user-bubble: #F3F3F7;
+  --color-text-secondary: #5e5e5e;
+  --color-text-tertiary: #656871;
+  --color-text-muted: #9ca3af;
+  --color-text-on-primary: #ffffff;
+  --color-success: #00802f;
+  --color-success-dark: #00471e;
+  --color-success-light: #d9ffd6;
+  --color-success-hover: #005c26;
+  --color-success-bg: rgba(0, 128, 47, .1);
+  --color-success-border: rgba(0, 128, 47, .3);
+  --color-success-foreground: #00802f;
+  --color-success-dark-foreground: #00471e;
+  --color-error: #db0000;
+  --color-error-dark: #700000;
+  --color-error-light: #ffe0e0;
+  --color-error-hover: #ffe0e0;
+  --color-error-bg: rgba(219, 0, 0, .08);
+  --color-error-border: #ffe0e0;
+  --color-error-active-border: #db0000;
+  --color-error-foreground: #db0000;
+  --color-error-dark-foreground: #700000;
+  --color-error-inverse: #ffffff;
+  --color-warning: #f2b100;
+  --color-warning-dark: #573a00;
+  --color-warning-light: #fffbbd;
+  --color-warning-hover: #db9200;
+  --color-warning-bg: rgba(242, 177, 0, .1);
+  --color-warning-border: rgba(242, 177, 0, .3);
+  --color-warning-foreground: #f2b100;
+  --color-warning-dark-foreground: #573a00;
+  --color-warning-inverse: #573a00;
+  --color-surface-warning: #fffbbd;
+  --color-text-warning: #573a00;
+  --color-info: #006ce0;
+  --color-info-dark: #002a66;
+  --color-info-light: #d1f1ff;
+  --color-info-hover: #003b8f;
+  --color-info-bg: rgba(0, 108, 224, .08);
+  --color-info-border: rgba(0, 108, 224, .3);
+  --color-info-foreground: #006ce0;
+  --color-info-dark-foreground: #002a66;
+  --color-info-inverse: #ffffff;
+  --color-overlay: rgba(0, 0, 0, .5);
+  --color-shadow: rgba(0, 0, 0, .08);
+  --color-hover: rgba(0, 0, 0, .05);
+  --color-tooltip-bg: rgba(0, 0, 0, .85);
+  --color-tooltip-text: #ffffff;
+  --color-voice-purple: #8575ff;
+  --color-voice-purple-dark: #4200db;
+  --color-voice-purple-light: #8575ff;
+  --color-voice-red: #db0000;
+  --color-voice-red-dark: #700000;
+  --color-voice-amber: #f2b100;
+  --color-voice-purple-glow: rgba(66, 0, 219, .4);
+  --color-voice-red-glow: rgba(219, 0, 0, .4);
+  --font-sans: "Amazon Ember", "Helvetica Neue", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "SF Mono", "Monaco", "Menlo", "Consolas", monospace;
+  --text-2xs: .5625rem;
+  --text-xs: .625rem;
+  --text-sm: .6875rem;
+  --text-base: .75rem;
+  --text-md: .8125rem;
+  --text-lg: .875rem;
+  --text-xl: 1rem;
+  --text-2xl: 1.125rem;
+  --text-3xl: 1.25rem;
+  --text-4xl: 1.5rem;
+  --text-5xl: 2rem;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-card: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 8px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, .08);
+  --color-success-bg-solid: #d9ffd6;
+  --color-error-bg-solid: #ffe0e0;
+  --color-error-border-solid: #ffe0e0;
+  --color-warning-bg-solid: #fffbbd;
+  --color-warning-text: #573a00;
+  --color-info-bg-solid: #d1f1ff;
+  --color-info-bg-solid-alt: #d1f1ff;
+  --color-info-text: #002a66;
+  --color-info-text-alt: #002a66;
+  --color-emerald: #10b981;
+  --color-teal: #4ecdc4;
+  --color-code-bg: #F3F3F7;
+  --color-code-header-bg: #f1f3f5;
+  --color-code-text: #24292e;
+  --color-code-border: #e1e4e8;
+  --color-code-muted: #6a737d;
+  --color-inline-code-bg: #F3F3F7;
+  --color-inline-code-text: #24292e;
+  --color-inline-code-border: #e1e4e8;
+  --color-scrollbar-thumb: #d1d5db;
+  --color-scrollbar-track: transparent;
+  --color-graph-node-text: #333333;
+  --color-graph-node-text-dim: #7F8C8D;
+  --color-graph-edge-default: #95A5A6;
+  --color-graph-edge-cross: #E67E22;
+  --color-graph-edge-text: #666666;
+  --color-graph-edge-stroke: #ffffff;
+  --color-graph-highlight-bg: #FF6B6B;
+  --color-graph-highlight-border: #E74C3C;
+  --color-graph-search-bg: #FFD700;
+  --color-graph-search-border: #FFA500;
+  --color-graph-focus-border: #C0392B;
+  --color-graph-external-border: #95A5A6;
+  --color-graph-cat-file: #3498DB;
+  --color-graph-cat-folder: #7F8C8D;
+  --color-graph-cat-file-aggregate: #2980B9;
+  --color-graph-cat-class: #9B59B6;
+  --color-graph-cat-function: #2ECC71;
+  --color-graph-cat-method: #1ABC9C;
+  --color-graph-cat-variable: #F39C12;
+  --color-graph-cat-import: #D35400;
+  --color-graph-cat-module: #5B6ABF;
+  --color-graph-cat-concept: #E74C3C;
+  --color-graph-cat-person: #FF6B6B;
+  --color-graph-cat-org: #4ECDC4;
+  --color-graph-cat-organization: #4ECDC4;
+  --color-graph-cat-product: #A29BFE;
+  --color-graph-cat-metric: #FD79A8;
+  --color-graph-cat-location: #34495E;
+  --color-graph-cat-date: #E056A0;
+  --color-graph-cat-code: #3498DB;
+  --color-graph-cat-doc: #7F8C8D;
+  --color-graph-cat-url: #00B894;
+  --color-graph-cat-email: #6C5CE7;
+  --color-graph-cat-unknown: #BDC3C7;
+  --color-graph-rel-contains: #BDC3C7;
+  --color-graph-rel-extends: #9B59B6;
+  --color-graph-rel-implements: #3498DB;
+  --color-graph-rel-imports: #E67E22;
+  --color-graph-rel-uses: #2ECC71;
+  --color-graph-rel-calls: #27AE60;
+  --color-graph-rel-references: #F39C12;
+  --color-graph-rel-related-to: #95A5A6;
+  --color-graph-rel-works-on: #E74C3C;
+  --color-graph-rel-owns: #1ABC9C;
+  --color-graph-rel-depends-on: #E67E22;
+  --color-graph-rel-parent-of: #BDC3C7;
+  --qs-content: #ffffff;
+  --qs-main: #f9fafb;
+  --qs-primary-foreground: #1a1a1a;
+  --qs-secondary-foreground: #5e5e5e;
+  --qs-tertiary-foreground: #9ca3af;
+  --qs-placeholder-foreground: #9ca3af;
+  --qs-divider: rgba(0, 0, 0, .12);
+  --qs-default-border: rgba(0, 0, 0, .12);
+  --qs-neutral-soft: #d1d5db;
+  --qs-neutral-gray-50: #f9fafb;
+  --qs-tertiary-background: #f9fafb;
+  --qs-action-hover: rgba(0, 0, 0, .05);
+  --qs-primary-default: #4200db;
+  --qs-primary-dark: #35009e;
+  --qs-primary-light: #e8e6ff;
+  --qs-success-default: #00802f;
+  --qs-error-default: #db0000;
+  --qs-font-sans: "Amazon Ember", "Helvetica Neue", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --react-pdf-text-layer: 1;
+  --highlight-bg-color: rgba(180, 0, 170, 1);
+  --highlight-selected-bg-color: rgba(0, 100, 0, 1);
+  --react-pdf-annotation-layer: 1;
+  --annotation-unfocused-field-background: url("data:image/svg+xml;charset=UTF-8,<svg width='1px' height='1px' xmlns='http://www.w3.org/2000/svg'><rect width='100%' height='100%' style='fill:rgba(0, 54, 255, 0.13);'/></svg>");
+  --input-focus-border-color: Highlight;
+  --input-focus-outline: 1px solid Canvas;
+  --input-unfocused-border-color: transparent;
+  --input-disabled-border-color: transparent;
+  --input-hover-border-color: black;
+  --link-outline: none;
+}
+body { background: var(--color-bg); }</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Delivery Tracker</title>
+    <style>
+        :root {
+            --color-bg: #f0f2f5;
+            --color-bg-secondary: #ffffff;
+            --color-text: #1a1a2e;
+            --color-text-secondary: #44546f;
+            --color-text-muted: #8993a4;
+            --color-border-light: #e8eaed;
+            --color-border: #dfe1e6;
+            --color-surface: #ffffff;
+            --color-primary: #0052CC;
+            --color-primary-light: #deebff;
+            --color-success: #36b37e;
+            --color-success-light: #e3fcef;
+            --color-error: #de350b;
+            --color-warning: #ff991f;
+            --color-warning-light: #fff7e6;
+            --color-info: #0065ff;
+            --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-mono: 'SF Mono', Consolas, monospace;
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+            --radius-pill: 100px;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: var(--font-sans);
+            background: var(--color-bg);
+            color: var(--color-text);
+            min-height: 100vh;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0052CC, #0747a6);
+            color: white;
+            padding: 24px 32px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow-md);
+        }
+        .header h1 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+        .header p { font-size: 13px; opacity: 0.85; }
+        .header-actions { display: flex; gap: 12px; margin-top: 16px; }
+
+        .btn {
+            padding: 8px 16px;
+            border-radius: var(--radius-sm);
+            border: none;
+            font-size: 13px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn-primary { background: white; color: var(--color-primary); }
+        .btn-primary:hover { background: #f0f4ff; }
+        .btn-secondary { background: rgba(255,255,255,0.15); color: white; border: 1px solid rgba(255,255,255,0.3); }
+        .btn-secondary:hover { background: rgba(255,255,255,0.25); }
+        .btn-success { background: var(--color-success); color: white; }
+        .btn-success:hover { background: #2d9e6b; }
+        .btn-danger { background: var(--color-error); color: white; }
+        .btn-danger:hover { background: #c42f0a; }
+        .btn-outline { background: none; color: var(--color-text); border: 1px solid var(--color-border); }
+        .btn-outline:hover { background: var(--color-border-light); }
+
+        .overall-progress {
+            background: var(--color-bg-secondary);
+            padding: 16px 32px;
+            border-bottom: 1px solid var(--color-border-light);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .progress-bar-container {
+            flex: 1; height: 8px;
+            background: var(--color-border-light);
+            border-radius: var(--radius-pill);
+            overflow: hidden;
+        }
+        .progress-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-success));
+            border-radius: var(--radius-pill);
+            transition: width 0.4s ease;
+        }
+        .progress-text { font-size: 14px; font-weight: 600; min-width: 60px; }
+        .progress-label { font-size: 12px; color: var(--color-text-muted); }
+
+        .main-content { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+        .training-list { display: grid; gap: 16px; }
+        .training-card {
+            background: var(--color-bg-secondary);
+            border-radius: var(--radius-lg);
+            padding: 20px 24px;
+            border: 1px solid var(--color-border-light);
+            box-shadow: var(--shadow-sm);
+            cursor: pointer;
+            transition: all 0.15s ease;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .training-card:hover {
+            border-color: var(--color-primary);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-1px);
+        }
+        .training-card-info { flex: 1; }
+        .training-card-info h3 { font-size: 16px; margin-bottom: 4px; }
+        .training-card-info p { font-size: 13px; color: var(--color-text-secondary); }
+        .training-card-progress { text-align: right; }
+        .training-card-progress .pct { font-size: 20px; font-weight: 700; font-family: var(--font-mono); }
+        .training-card-badge {
+            padding: 4px 10px; border-radius: var(--radius-pill);
+            font-size: 11px; font-weight: 600; text-transform: uppercase;
+            display: inline-block; margin-top: 4px;
+        }
+        .badge-prep { background: var(--color-warning-light); color: #b06c00; }
+        .badge-active { background: var(--color-primary-light); color: var(--color-primary); }
+        .badge-complete { background: var(--color-success-light); color: #1b7a4e; }
+
+        .section {
+            background: var(--color-bg-secondary);
+            border-radius: var(--radius-lg);
+            margin-bottom: 20px;
+            border: 1px solid var(--color-border-light);
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+        }
+        .section-header {
+            padding: 16px 24px;
+            display: flex; align-items: center; gap: 12px;
+            cursor: pointer; user-select: none;
+            transition: background 0.15s;
+        }
+        .section-header:hover { background: #f8f9fa; }
+        .section-icon {
+            width: 36px; height: 36px; border-radius: var(--radius-md);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 18px; color: white;
+        }
+        .section-icon.info { background: var(--color-primary); }
+        .section-icon.trainees { background: #6554c0; }
+        .section-icon.prep { background: #ff991f; }
+        .section-icon.during { background: #00b8d9; }
+        .section-icon.post { background: var(--color-success); }
+        .section-title { font-size: 15px; font-weight: 600; flex: 1; }
+        .section-counter {
+            font-size: 12px; font-weight: 600; padding: 3px 10px;
+            border-radius: var(--radius-pill);
+            background: var(--color-border-light); color: var(--color-text-secondary);
+        }
+        .section-counter.complete { background: var(--color-success-light); color: #1b7a4e; }
+        .section-chevron {
+            font-size: 12px; color: var(--color-text-muted);
+            transition: transform 0.2s;
+        }
+        .section.collapsed .section-chevron { transform: rotate(-90deg); }
+        .section-body { padding: 0 24px 20px; }
+        .section.collapsed .section-body { display: none; }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+        }
+        .form-group { display: flex; flex-direction: column; gap: 4px; }
+        .form-group label {
+            font-size: 11px; font-weight: 600; color: var(--color-text-muted);
+            text-transform: uppercase; letter-spacing: 0.05em;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            padding: 8px 12px;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            font-size: 14px; font-family: var(--font-sans);
+            color: var(--color-text); background: white;
+            transition: border-color 0.15s;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none; border-color: var(--color-primary);
+            box-shadow: 0 0 0 2px rgba(0, 82, 204, 0.1);
+        }
+
+        .checklist { list-style: none; }
+        .checklist-item {
+            display: flex; align-items: center; gap: 12px;
+            padding: 12px 16px; border-radius: var(--radius-md);
+            transition: background 0.15s;
+            border-bottom: 1px solid var(--color-border-light);
+        }
+        .checklist-item:last-child { border-bottom: none; }
+        .checklist-item:hover { background: #f8f9fa; }
+        .checklist-item.completed { opacity: 0.7; }
+        .checklist-item.completed .checklist-label {
+            text-decoration: line-through; color: var(--color-text-muted);
+        }
+        .checkbox-custom {
+            width: 22px; height: 22px;
+            border: 2px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            display: flex; align-items: center; justify-content: center;
+            cursor: pointer; transition: all 0.15s; flex-shrink: 0;
+        }
+        .checkbox-custom:hover { border-color: var(--color-primary); }
+        .checkbox-custom.checked {
+            background: var(--color-success); border-color: var(--color-success);
+            color: white; font-size: 13px; font-weight: 700;
+        }
+        .checklist-label { font-size: 14px; flex: 1; }
+        .checklist-timestamp {
+            display: block; font-size: 11px; color: var(--color-text-muted);
+            margin-top: 2px; font-style: italic;
+        }
+        .checklist-icon { width: 20px; text-align: center; font-size: 15px; }
+        .checklist-status {
+            font-size: 11px; font-weight: 600; padding: 3px 8px;
+            border-radius: var(--radius-pill); text-transform: uppercase;
+        }
+        .status-completed { background: var(--color-success-light); color: #1b7a4e; }
+        .status-pending { background: #f4f5f7; color: var(--color-text-muted); }
+
+        .trainees-area { margin-top: 12px; }
+        .trainees-area textarea {
+            width: 100%; min-height: 80px; padding: 12px;
+            border: 1px solid var(--color-border); border-radius: var(--radius-sm);
+            font-size: 13px; font-family: var(--font-mono); resize: vertical;
+        }
+        .trainees-count { font-size: 12px; color: var(--color-text-muted); margin-top: 4px; }
+
+        .empty-state { text-align: center; padding: 60px 24px; }
+        .empty-state .empty-icon { font-size: 48px; margin-bottom: 16px; }
+        .empty-state h2 { font-size: 20px; margin-bottom: 8px; }
+        .empty-state p { font-size: 14px; color: var(--color-text-muted); margin-bottom: 24px; }
+
+        .modal-overlay {
+            display: none; position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.5); z-index: 200;
+            align-items: center; justify-content: center; padding: 24px;
+        }
+        .modal-overlay.active { display: flex; }
+        .modal {
+            background: white; border-radius: var(--radius-lg);
+            max-width: 600px; width: 100%; max-height: 80vh;
+            overflow-y: auto; box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+        }
+        .modal-header {
+            padding: 20px 24px; border-bottom: 1px solid var(--color-border-light);
+            display: flex; align-items: center; justify-content: space-between;
+        }
+        .modal-header h2 { font-size: 18px; }
+        .modal-close {
+            width: 32px; height: 32px; border: none; background: none;
+            cursor: pointer; font-size: 18px; color: var(--color-text-muted);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+        }
+        .modal-close:hover { background: var(--color-border-light); }
+        .modal-body { padding: 24px; }
+        .modal-footer {
+            padding: 16px 24px; border-top: 1px solid var(--color-border-light);
+            display: flex; justify-content: flex-end; gap: 8px;
+        }
+        .error-msg {
+            color: var(--color-error); font-size: 12px; margin-top: 8px; display: none;
+        }
+
+        .back-btn {
+            display: inline-flex; align-items: center; gap: 6px;
+            color: var(--color-primary); font-size: 13px; font-weight: 500;
+            cursor: pointer; margin-bottom: 16px; padding: 6px 0;
+        }
+        .back-btn:hover { text-decoration: underline; }
+
+        .view-detail { display: none; }
+        .view-detail.active { display: block; }
+        .view-list { display: none; }
+        .view-list.active { display: block; }
+
+        .delete-btn {
+            position: absolute; top: 12px; right: 12px;
+            background: none; border: none; cursor: pointer;
+            color: var(--color-text-muted); font-size: 14px; padding: 4px 8px;
+            border-radius: var(--radius-sm);
+        }
+        .delete-btn:hover { background: #fee; color: var(--color-error); }
+        .training-card { position: relative; }
+
+        @media (max-width: 768px) {
+            .main-content { padding: 16px; }
+            .form-grid { grid-template-columns: 1fr; }
+            .header { padding: 16px 20px; }
+            .overall-progress { padding: 12px 20px; flex-wrap: wrap; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>🎓 Training Delivery Tracker</h1>
+    <p>Manage your training lifecycle — from preparation to post-delivery</p>
+    <div class="header-actions">
+        <button class="btn btn-primary" id="btnNewTraining">+ New Training</button>
+        <button class="btn btn-secondary" id="btnExport">⇩ Export</button>
+    </div>
+</div>
+
+<div class="overall-progress" id="overallProgress" style="display:none;">
+    <span class="progress-label">Overall Progress</span>
+    <div class="progress-bar-container">
+        <div class="progress-bar-fill" id="overallProgressBar" style="width: 0%"></div>
+    </div>
+    <span class="progress-text" id="overallProgressText">0%</span>
+</div>
+
+<div class="main-content">
+    <div id="listView" class="view-list active">
+        <div id="trainingListContainer"></div>
+    </div>
+
+    <div id="detailView" class="view-detail">
+        <div class="back-btn" id="backBtn">← Back to All Trainings</div>
+
+        <div class="section" id="sectionInfo">
+            <div class="section-header" data-section="sectionInfo">
+                <div class="section-icon info">ℹ</div>
+                <span class="section-title">Class Information</span>
+                <span class="section-counter" id="counterInfo">0/6</span>
+                <span class="section-chevron">▼</span>
+            </div>
+            <div class="section-body">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Class Name</label>
+                        <input type="text" id="className" placeholder="Enter class name">
+                    </div>
+                    <div class="form-group">
+                        <label>Batch ID</label>
+                        <input type="text" id="batchId" placeholder="Enter batch ID">
+                    </div>
+                    <div class="form-group">
+                        <label>Schedule Start</label>
+                        <input type="date" id="scheduleStart">
+                    </div>
+                    <div class="form-group">
+                        <label>Schedule End</label>
+                        <input type="date" id="scheduleEnd">
+                    </div>
+                    <div class="form-group">
+                        <label>Training Type</label>
+                        <select id="trainingType">
+                            <option value="">Select type</option>
+                            <option value="New Hire">New Hire</option>
+                            <option value="Upskill">Upskill</option>
+                            <option value="Cross-training">Cross-training</option>
+                            <option value="Refresher">Refresher</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Delivery Mode</label>
+                        <select id="deliveryMode">
+                            <option value="">Select mode</option>
+                            <option value="Virtual">Virtual</option>
+                            <option value="In-person">In-person</option>
+                            <option value="Hybrid">Hybrid</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="sectionTrainees">
+            <div class="section-header" data-section="sectionTrainees">
+                <div class="section-icon trainees">👥</div>
+                <span class="section-title">Trainees Information</span>
+                <span class="section-counter" id="counterTrainees">0/3</span>
+                <span class="section-chevron">▼</span>
+            </div>
+            <div class="section-body">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Initial Roster</label>
+                        <input type="number" id="initialRoster" placeholder="Initial count">
+                    </div>
+                    <div class="form-group">
+                        <label>Expected Headcount</label>
+                        <input type="number" id="expectedHC" placeholder="Expected HC">
+                    </div>
+                    <div class="form-group">
+                        <label>Final Roster</label>
+                        <input type="number" id="finalRoster" placeholder="Final count">
+                    </div>
+                </div>
+                <div class="trainees-area">
+                    <label style="font-size:11px; font-weight:600; color:var(--color-text-muted); text-transform:uppercase; letter-spacing:0.05em; display:block; margin-bottom:4px;">Trainees Login List</label>
+                    <textarea id="traineesLogins" placeholder="Enter trainee logins (one per line)"></textarea>
+                    <div class="trainees-count" id="traineeCount">0 trainees listed</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="sectionPrep">
+            <div class="section-header" data-section="sectionPrep">
+                <div class="section-icon prep">📋</div>
+                <span class="section-title">Preparation (Before Training)</span>
+                <span class="section-counter" id="counterPrep">0/9</span>
+                <span class="section-chevron">▼</span>
+            </div>
+            <div class="section-body">
+                <ul class="checklist" id="checklistPrep"></ul>
+            </div>
+        </div>
+
+        <div class="section" id="sectionDuring">
+            <div class="section-header" data-section="sectionDuring">
+                <div class="section-icon during">🏫</div>
+                <span class="section-title">During Class (Training Delivery)</span>
+                <span class="section-counter" id="counterDuring">0/7</span>
+                <span class="section-chevron">▼</span>
+            </div>
+            <div class="section-body">
+                <ul class="checklist" id="checklistDuring"></ul>
+            </div>
+        </div>
+
+        <div class="section" id="sectionPost">
+            <div class="section-header" data-section="sectionPost">
+                <div class="section-icon post">🏁</div>
+                <span class="section-title">Post Class (After Training)</span>
+                <span class="section-counter" id="counterPost">0/6</span>
+                <span class="section-chevron">▼</span>
+            </div>
+            <div class="section-body">
+                <ul class="checklist" id="checklistPost"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="newTrainingModal">
+    <div class="modal">
+        <div class="modal-header">
+            <h2>New Training</h2>
+            <button class="modal-close" id="modalCloseBtn">×</button>
+        </div>
+        <div class="modal-body">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Class Name *</label>
+                    <input type="text" id="newClassName" placeholder="Enter class name">
+                </div>
+                <div class="form-group">
+                    <label>Batch ID *</label>
+                    <input type="text" id="newBatchId" placeholder="Enter batch ID">
+                </div>
+                <div class="form-group">
+                    <label>Schedule Start</label>
+                    <input type="date" id="newScheduleStart">
+                </div>
+                <div class="form-group">
+                    <label>Schedule End</label>
+                    <input type="date" id="newScheduleEnd">
+                </div>
+                <div class="form-group">
+                    <label>Training Type</label>
+                    <select id="newTrainingType">
+                        <option value="">Select type</option>
+                        <option value="New Hire">New Hire</option>
+                        <option value="Upskill">Upskill</option>
+                        <option value="Cross-training">Cross-training</option>
+                        <option value="Refresher">Refresher</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Delivery Mode</label>
+                    <select id="newDeliveryMode">
+                        <option value="">Select mode</option>
+                        <option value="Virtual">Virtual</option>
+                        <option value="In-person">In-person</option>
+                        <option value="Hybrid">Hybrid</option>
+                    </select>
+                </div>
+            </div>
+            <div class="error-msg" id="modalError">Please enter at least a Class Name or Batch ID.</div>
+        </div>
+        <div class="modal-footer">
+            <button class="btn btn-outline" id="modalCancelBtn">Cancel</button>
+            <button class="btn btn-success" id="modalCreateBtn">✓ Create Training</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    var PREP_ITEMS = [
+        { id: "commandSim", label: "Command SIM Acknowledged", icon: "\u{1F4BB}" },
+        { id: "contentReview", label: "Content Review Completed", icon: "\u{1F4D6}" },
+        { id: "cohortCreation", label: "Cohort Creation (Training Hub)", icon: "\u{1F465}" },
+        { id: "assignCurricula", label: "Assign Curricula to Trainees", icon: "\u{1F4CB}" },
+        { id: "outlookInvite", label: "Outlook Invite Sent to Participants", icon: "\u{1F4E7}" },
+        { id: "mintClassRoster", label: "MINT Class Roster Updated", icon: "\u{1F4CA}" },
+        { id: "slackRoom", label: "Slack Channel Created for Trainees", icon: "\u{1F4AC}" },
+        { id: "adobeRoom", label: "Adobe Room Setup", icon: "\u{1F3A5}" },
+        { id: "zoomRoom", label: "Zoom Room Setup", icon: "\u{1F4F9}" }
+    ];
+
+    var DURING_ITEMS = [
+        { id: "mintRosterUpdate", label: "MINT Roster Update (Move In/Out)", icon: "\u{1F504}" },
+        { id: "attendance", label: "Attendance Tracked", icon: "\u{1F4CB}" },
+        { id: "moduleCompletion", label: "Module Content Completed", icon: "\u{2705}" },
+        { id: "observations", label: "Training Observations Recorded (Trainer Hub)", icon: "\u{1F441}" },
+        { id: "eoc", label: "End of Class Survey Completed", icon: "\u{1F4CA}" },
+        { id: "eocResponses", label: "EOC Responses Reviewed", icon: "\u{1F4C8}" },
+        { id: "eocReview", label: "EOC Review Completed", icon: "\u{1F50D}" }
+    ];
+
+    var POST_ITEMS = [
+        { id: "closeSIM", label: "Close Command SIM", icon: "\u{274C}" },
+        { id: "closeMint", label: "Close MINT", icon: "\u{1F512}" },
+        { id: "closeTrainingHub", label: "Close Training Hub", icon: "\u{2611}" },
+        { id: "updateMintFinal", label: "Final MINT Information Update", icon: "\u{270F}" },
+        { id: "recording", label: "Session Recording Made Public", icon: "\u{1F3AC}" },
+        { id: "postSummary", label: "Post-Training Summary Completed", icon: "\u{1F3F3}" }
+    ];
+
+    var trainings = [];
+    var currentTrainingId = null;
+
+    function loadData() {
+        try { trainings = JSON.parse(localStorage.getItem("trainingTracker") || "[]"); }
+        catch(e) { trainings = []; }
+    }
+
+    function saveData() {
+        try { localStorage.setItem("trainingTracker", JSON.stringify(trainings)); }
+        catch(e) { /* sandbox may block localStorage */ }
+    }
+
+    function calculateProgress(training) {
+        var allItems = PREP_ITEMS.concat(DURING_ITEMS).concat(POST_ITEMS);
+        var total = allItems.length;
+        var completed = 0;
+        for (var i = 0; i < allItems.length; i++) {
+            if (training.checklist && training.checklist[allItems[i].id]) completed++;
+        }
+        return Math.round((completed / total) * 100);
+    }
+
+    function renderListView() {
+        var container = document.getElementById("trainingListContainer");
+        if (trainings.length === 0) {
+            container.innerHTML = '<div class="empty-state"><div class="empty-icon">&#127891;</div><h2>No Trainings Yet</h2><p>Create your first training to start tracking your delivery checklist.</p><button class="btn btn-success" id="emptyCreateBtn">&#43; Create First Training</button></div>';
+            var emptyBtn = document.getElementById("emptyCreateBtn");
+            if (emptyBtn) emptyBtn.onclick = openNewTrainingModal;
+            return;
+        }
+        var html = '<div class="training-list">';
+        for (var i = 0; i < trainings.length; i++) {
+            var t = trainings[i];
+            var progress = calculateProgress(t);
+            var badge = progress === 100 ? "badge-complete" : (progress > 0 ? "badge-active" : "badge-prep");
+            var badgeText = progress === 100 ? "Complete" : (progress > 0 ? "In Progress" : "Not Started");
+            var progressColor = progress === 100 ? "var(--color-success)" : "var(--color-primary)";
+            html += '<div class="training-card" data-id="' + t.id + '">';
+            html += '<div class="training-card-info">';
+            html += '<h3>' + escapeHtml(t.className || "Untitled Training") + '</h3>';
+            html += '<p>Batch: ' + escapeHtml(t.batchId || "\u2014") + ' &nbsp;|&nbsp; ' + escapeHtml(t.trainingType || "No type") + ' &nbsp;|&nbsp; ' + escapeHtml(t.deliveryMode || "No mode") + '</p>';
+            html += '<p style="margin-top:4px;">&#128197; ' + escapeHtml(t.scheduleStart || "\u2014") + ' to ' + escapeHtml(t.scheduleEnd || "\u2014") + '</p>';
+            html += '</div>';
+            html += '<div class="training-card-progress">';
+            html += '<div class="pct" style="color:' + progressColor + '">' + progress + '%</div>';
+            html += '<span class="training-card-badge ' + badge + '">' + badgeText + '</span>';
+            html += '</div>';
+            html += '<button class="delete-btn" data-delete="' + t.id + '" title="Delete">&times;</button>';
+            html += '</div>';
+        }
+        html += '</div>';
+        container.innerHTML = html;
+
+        var cards = container.querySelectorAll(".training-card");
+        for (var j = 0; j < cards.length; j++) {
+            (function(card) {
+                card.onclick = function(e) {
+                    if (e.target.classList.contains("delete-btn") || e.target.closest(".delete-btn")) return;
+                    openTraining(card.getAttribute("data-id"));
+                };
+            })(cards[j]);
+        }
+        var deleteBtns = container.querySelectorAll(".delete-btn");
+        for (var k = 0; k < deleteBtns.length; k++) {
+            (function(btn) {
+                btn.onclick = function(e) {
+                    e.stopPropagation();
+                    var id = btn.getAttribute("data-delete");
+                    trainings = trainings.filter(function(t) { return t.id !== id; });
+                    saveData();
+                    renderListView();
+                };
+            })(deleteBtns[k]);
+        }
+    }
+
+    function openTraining(id) {
+        currentTrainingId = id;
+        var training = trainings.find(function(t) { return t.id === id; });
+        if (!training) return;
+
+        document.getElementById("listView").classList.remove("active");
+        document.getElementById("detailView").classList.add("active");
+        document.getElementById("overallProgress").style.display = "flex";
+
+        document.getElementById("className").value = training.className || "";
+        document.getElementById("batchId").value = training.batchId || "";
+        document.getElementById("scheduleStart").value = training.scheduleStart || "";
+        document.getElementById("scheduleEnd").value = training.scheduleEnd || "";
+        document.getElementById("trainingType").value = training.trainingType || "";
+        document.getElementById("deliveryMode").value = training.deliveryMode || "";
+        document.getElementById("initialRoster").value = training.initialRoster || "";
+        document.getElementById("expectedHC").value = training.expectedHC || "";
+        document.getElementById("finalRoster").value = training.finalRoster || "";
+        document.getElementById("traineesLogins").value = training.traineesLogins || "";
+
+        updateTraineeCount();
+        renderChecklists(training);
+        updateAllCounters(training);
+        updateOverallProgress(training);
+    }
+
+    function showListView() {
+        document.getElementById("detailView").classList.remove("active");
+        document.getElementById("listView").classList.add("active");
+        document.getElementById("overallProgress").style.display = "none";
+        currentTrainingId = null;
+        renderListView();
+    }
+
+    function renderChecklists(training) {
+        renderChecklist("checklistPrep", PREP_ITEMS, training);
+        renderChecklist("checklistDuring", DURING_ITEMS, training);
+        renderChecklist("checklistPost", POST_ITEMS, training);
+    }
+
+    function renderChecklist(containerId, items, training) {
+        var container = document.getElementById(containerId);
+        var html = "";
+        for (var i = 0; i < items.length; i++) {
+            var item = items[i];
+            var checked = training.checklist && training.checklist[item.id];
+            var timestamp = training.timestamps && training.timestamps[item.id];
+            var timeStr = timestamp ? formatTimestamp(timestamp) : "";
+            html += '<li class="checklist-item ' + (checked ? "completed" : "") + '">';
+            html += '<div class="checkbox-custom ' + (checked ? "checked" : "") + '" data-item="' + item.id + '">' + (checked ? "\u2713" : "") + '</div>';
+            html += '<span class="checklist-icon" style="color:' + (checked ? "var(--color-success)" : "var(--color-text-muted)") + '">' + item.icon + '</span>';
+            html += '<span class="checklist-label">' + escapeHtml(item.label);
+            if (checked && timeStr) {
+                html += '<span class="checklist-timestamp">' + timeStr + '</span>';
+            }
+            html += '</span>';
+            html += '<span class="checklist-status ' + (checked ? "status-completed" : "status-pending") + '">' + (checked ? "Completed" : "Pending") + '</span>';
+            html += '</li>';
+        }
+        container.innerHTML = html;
+
+        var checkboxes = container.querySelectorAll(".checkbox-custom");
+        for (var j = 0; j < checkboxes.length; j++) {
+            (function(cb) {
+                cb.onclick = function() { toggleItem(cb.getAttribute("data-item")); };
+            })(checkboxes[j]);
+        }
+    }
+
+    function toggleItem(itemId) {
+        var training = trainings.find(function(t) { return t.id === currentTrainingId; });
+        if (!training) return;
+        if (!training.checklist) training.checklist = {};
+        if (!training.timestamps) training.timestamps = {};
+        training.checklist[itemId] = !training.checklist[itemId];
+        if (training.checklist[itemId]) {
+            training.timestamps[itemId] = new Date().toISOString();
+        } else {
+            delete training.timestamps[itemId];
+        }
+        saveData();
+        renderChecklists(training);
+        updateAllCounters(training);
+        updateOverallProgress(training);
+    }
+
+    function updateAllCounters(training) {
+        updateCounter("counterPrep", PREP_ITEMS, training);
+        updateCounter("counterDuring", DURING_ITEMS, training);
+        updateCounter("counterPost", POST_ITEMS, training);
+        updateInfoCounter(training);
+        updateTraineesCounter(training);
+    }
+
+    function updateCounter(counterId, items, training) {
+        var completed = 0;
+        for (var i = 0; i < items.length; i++) {
+            if (training.checklist && training.checklist[items[i].id]) completed++;
+        }
+        var el = document.getElementById(counterId);
+        el.textContent = completed + "/" + items.length;
+        el.className = "section-counter" + (completed === items.length ? " complete" : "");
+    }
+
+    function updateInfoCounter(training) {
+        var filled = 0;
+        if (training.className) filled++;
+        if (training.batchId) filled++;
+        if (training.scheduleStart) filled++;
+        if (training.scheduleEnd) filled++;
+        if (training.trainingType) filled++;
+        if (training.deliveryMode) filled++;
+        var el = document.getElementById("counterInfo");
+        el.textContent = filled + "/6";
+        el.className = "section-counter" + (filled === 6 ? " complete" : "");
+    }
+
+    function updateTraineesCounter(training) {
+        var filled = 0;
+        if (training.initialRoster) filled++;
+        if (training.expectedHC) filled++;
+        if (training.finalRoster) filled++;
+        var el = document.getElementById("counterTrainees");
+        el.textContent = filled + "/3";
+        el.className = "section-counter" + (filled === 3 ? " complete" : "");
+    }
+
+    function updateOverallProgress(training) {
+        var progress = calculateProgress(training);
+        document.getElementById("overallProgressBar").style.width = progress + "%";
+        document.getElementById("overallProgressText").textContent = progress + "%";
+    }
+
+    function saveCurrentTraining() {
+        if (!currentTrainingId) return;
+        var training = trainings.find(function(t) { return t.id === currentTrainingId; });
+        if (!training) return;
+        training.className = document.getElementById("className").value;
+        training.batchId = document.getElementById("batchId").value;
+        training.scheduleStart = document.getElementById("scheduleStart").value;
+        training.scheduleEnd = document.getElementById("scheduleEnd").value;
+        training.trainingType = document.getElementById("trainingType").value;
+        training.deliveryMode = document.getElementById("deliveryMode").value;
+        training.initialRoster = document.getElementById("initialRoster").value;
+        training.expectedHC = document.getElementById("expectedHC").value;
+        training.finalRoster = document.getElementById("finalRoster").value;
+        training.traineesLogins = document.getElementById("traineesLogins").value;
+        updateAllCounters(training);
+        updateOverallProgress(training);
+        saveData();
+        updateTraineeCount();
+    }
+
+    function updateTraineeCount() {
+        var logins = document.getElementById("traineesLogins").value.trim();
+        var count = logins ? logins.split("\n").filter(function(l) { return l.trim(); }).length : 0;
+        document.getElementById("traineeCount").textContent = count + " trainee" + (count !== 1 ? "s" : "") + " listed";
+    }
+
+    function toggleSection(sectionId) {
+        document.getElementById(sectionId).classList.toggle("collapsed");
+    }
+
+    function openNewTrainingModal() {
+        document.getElementById("newTrainingModal").classList.add("active");
+        document.getElementById("newClassName").value = "";
+        document.getElementById("newBatchId").value = "";
+        document.getElementById("newScheduleStart").value = "";
+        document.getElementById("newScheduleEnd").value = "";
+        document.getElementById("newTrainingType").value = "";
+        document.getElementById("newDeliveryMode").value = "";
+        document.getElementById("modalError").style.display = "none";
+    }
+
+    function closeModal() {
+        document.getElementById("newTrainingModal").classList.remove("active");
+    }
+
+    function createTraining() {
+        var className = document.getElementById("newClassName").value.trim();
+        var batchId = document.getElementById("newBatchId").value.trim();
+        if (!className && !batchId) {
+            document.getElementById("modalError").style.display = "block";
+            return;
+        }
+        var newTraining = {
+            id: "training_" + Date.now(),
+            className: className,
+            batchId: batchId,
+            scheduleStart: document.getElementById("newScheduleStart").value,
+            scheduleEnd: document.getElementById("newScheduleEnd").value,
+            trainingType: document.getElementById("newTrainingType").value,
+            deliveryMode: document.getElementById("newDeliveryMode").value,
+            initialRoster: "",
+            expectedHC: "",
+            finalRoster: "",
+            traineesLogins: "",
+            checklist: {},
+            createdAt: new Date().toISOString()
+        };
+        trainings.unshift(newTraining);
+        saveData();
+        closeModal();
+        openTraining(newTraining.id);
+    }
+
+    function exportData() {
+        try {
+            var dataStr = JSON.stringify(trainings, null, 2);
+            var blob = new Blob([dataStr], { type: "application/json" });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement("a");
+            a.href = url;
+            a.download = "training-tracker-export.json";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        } catch(e) { /* export not supported in this context */ }
+    }
+
+    function formatTimestamp(isoStr) {
+        try {
+            var d = new Date(isoStr);
+            var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+            var month = months[d.getMonth()];
+            var day = d.getDate();
+            var year = d.getFullYear();
+            var hours = d.getHours();
+            var minutes = d.getMinutes();
+            var ampm = hours >= 12 ? "PM" : "AM";
+            hours = hours % 12;
+            if (hours === 0) hours = 12;
+            var minStr = minutes < 10 ? "0" + minutes : "" + minutes;
+            return month + " " + day + ", " + year + " at " + hours + ":" + minStr + " " + ampm;
+        } catch(e) { return ""; }
+    }
+
+    function escapeHtml(str) {
+        var div = document.createElement("div");
+        div.appendChild(document.createTextNode(str));
+        return div.innerHTML;
+    }
+
+    // ========== EVENT BINDINGS ==========
+    document.getElementById("btnNewTraining").onclick = openNewTrainingModal;
+    document.getElementById("btnExport").onclick = exportData;
+    document.getElementById("backBtn").onclick = showListView;
+    document.getElementById("modalCloseBtn").onclick = closeModal;
+    document.getElementById("modalCancelBtn").onclick = closeModal;
+    document.getElementById("modalCreateBtn").onclick = createTraining;
+
+    var sectionHeaders = document.querySelectorAll(".section-header");
+    for (var i = 0; i < sectionHeaders.length; i++) {
+        (function(header) {
+            var sectionId = header.getAttribute("data-section");
+            if (sectionId) {
+                header.onclick = function() { toggleSection(sectionId); };
+            }
+        })(sectionHeaders[i]);
+    }
+
+    var formFields = document.querySelectorAll("#sectionInfo input, #sectionInfo select, #sectionTrainees input, #sectionTrainees textarea");
+    for (var i = 0; i < formFields.length; i++) {
+        formFields[i].onchange = saveCurrentTraining;
+    }
+    document.getElementById("traineesLogins").oninput = updateTraineeCount;
+
+    // ========== INIT ==========
+    loadData();
+    renderListView();
+</script>
+
+
+
+</body></html>
